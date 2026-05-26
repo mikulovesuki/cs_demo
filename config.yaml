@@ -1,0 +1,5 @@
+game: csgo
+days: 7
+request_delay_sec: 1.5
+max_retries: 3
+sqlite_path: data/prices.sqlite
